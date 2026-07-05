@@ -16,7 +16,7 @@ velkureret magasin frem for en frisørkæde.
 
 Brand-sandheden er: Klip & Karl er det enkleste, mest tilgængelige sted at
 få et godt klip i København. Klip fra 399 kr., fem saloner (Østergade,
-to på Nørrebrogade, Vestergade, Vesterbro i Odense), erfarne frisører,
+fem fiktive afdelinger i København og Odense), erfarne frisører,
 bæredygtige produkter. Lav pris, høj smag. Vi vil signalere kuratering
 og enkelhed — aldrig at det er billigt.
 

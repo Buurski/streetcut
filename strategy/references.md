@@ -7,11 +7,11 @@ Fiktiv demo-data (Klip & Karl er en fiktiv virksomhed).
 | Salon | Link |
 |---|---|
 | Generel booking | https://klipogkarl.planway.com |
-| Østergade 118 | https://klipogkarl.planway.com?d=27405 |
-| Nørrebrogade 310 | https://klipogkarl.planway.com?d=27407 |
-| Amagerbrogade 290 | https://klipogkarl.planway.com?d=28615 |
-| Vestergade 205 | https://klipogkarl.planway.com?d=27406 |
-| Vesterbro 240, Odense | https://klipogkarl.planway.com?d=28616 |
+| Østergade 118 | https://klipogkarl.planway.com |
+| Nørrebrogade 310 | https://klipogkarl.planway.com |
+| Amagerbrogade 290 | https://klipogkarl.planway.com |
+| Vestergade 205 | https://klipogkarl.planway.com |
+| Vesterbro 240, Odense | https://klipogkarl.planway.com |
 
 ## Salon-data
 
