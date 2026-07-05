@@ -1,31 +1,31 @@
 # Reference data — booking links og salon-info
 
-Hentet direkte fra street-cut.dk d. 19. maj 2026.
+Fiktiv demo-data (Klip & Karl er en fiktiv virksomhed).
 
 ## Booking (Planway deeplinks)
 
 | Salon | Link |
 |---|---|
-| Generel booking | https://street-cut.planway.com |
-| Falkoner Allé 26AB | https://street-cut.planway.com?d=27405 |
-| Nørrebrogade 63 | https://street-cut.planway.com?d=27407 |
-| Nørrebrogade 148 | https://street-cut.planway.com?d=28615 |
-| Rådhusstræde 3 | https://street-cut.planway.com?d=27406 |
-| Slotsgade 24, Odense | https://street-cut.planway.com?d=28616 |
+| Generel booking | https://klipogkarl.planway.com |
+| Østergade 118 | https://klipogkarl.planway.com?d=27405 |
+| Nørrebrogade 310 | https://klipogkarl.planway.com?d=27407 |
+| Amagerbrogade 290 | https://klipogkarl.planway.com?d=28615 |
+| Vestergade 205 | https://klipogkarl.planway.com?d=27406 |
+| Vesterbro 240, Odense | https://klipogkarl.planway.com?d=28616 |
 
 ## Salon-data
 
 | Salon | Adresse | Beskrivelse | Foto |
 |---|---|---|---|
-| Falkoner Allé 26AB | Frederiksberg | Lige over for Frederiksberg Centret | `assets/photos/salons/salon-falkoner-alle.png` |
-| Nørrebrogade 63 | Nørrebro | Lige ved Assistens Kirkegård | `assets/photos/salons/salon-norrebrogade-63.png` |
-| Nørrebrogade 148 | Nørrebro | Ved Runddelen | `assets/photos/salons/salon-norrebrogade-148.png` |
-| Rådhusstræde 3 | Indre by | Et stenkast fra Rådhuspladsen | `assets/photos/salons/salon-radhusstraede.png` |
-| Slotsgade 24, Odense | Odense C | Centrale Odense | `assets/photos/salons/salon-odense.png` |
+| Østergade 118 | København K | Midt i indre by, tæt på Kongens Nytorv | `assets/photos/salons/salon-1.png` |
+| Nørrebrogade 310 | København N | På det levende Nørrebro | `assets/photos/salons/salon-2.png` |
+| Amagerbrogade 290 | København S | Midt på Amager, et minut fra metroen | `assets/photos/salons/salon-3.png` |
+| Vestergade 205 | Odense C | I hjertet af Odense, tæt på gågaden | `assets/photos/salons/salon-4.png` |
+| Vesterbro 240 | Odense C | Centrale Odense, få minutter fra gågaden | `assets/photos/salons/salon-5.png` |
 
 ## Services & priser (kilde)
 
-Den fulde prisliste ligger på https://www.street-cut.dk/priser. Til Priser-teaser bruges de fem mest klippede:
+Den fulde prisliste ligger på https://www.klipogkarl.dk/priser. Til Priser-teaser bruges de fem mest klippede:
 
 | Service | Pris |
 |---|---|
@@ -37,12 +37,11 @@ Den fulde prisliste ligger på https://www.street-cut.dk/priser. Til Priser-teas
 
 ## Kontakt
 
-- Email: street-cut@street-cut.dk
-- Instagram: @streetcutcph
-- Facebook: @streetcutdk
+- Email: hej@klipogkarl.dk
+- Telefon: 12 34 56 78
 
 ## Logo-filer
 
-- `assets/logos/street-cut-logo-primary.svg` — primær, blå
-- `assets/logos/street-cut-logo.svg` — alternativ
-- `assets/logos/street-cut-logo-white.svg` — hvid (til mørke flader)
+- `assets/logos/klip-og-karl-logo-primary.svg` — primær, blå
+- `assets/logos/klip-og-karl-logo.svg` — alternativ
+- `assets/logos/klip-og-karl-logo-white.svg` — hvid (til mørke flader)

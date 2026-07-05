@@ -1,25 +1,25 @@
-# CLAUDE.md — Street Cut
+# CLAUDE.md — Klip & Karl
 
 Guide for future Claude sessions on this repo and similar editorial landing-page projects.
 
 ## What this repo is
 
-A single-page editorial landing site for Street-Cut — a Danish hair salon chain with five locations (Copenhagen + Odense). Produced from a Claude Design handoff bundle. Deployed as static HTML on Vercel.
+A single-page editorial landing site for Klip & Karl — a Danish hair salon chain with five locations (Copenhagen + Odense). Produced from a Claude Design handoff bundle. Deployed as static HTML on Vercel.
 
 - **Tech:** vanilla HTML + CSS + JS in a single file. No framework. No build step.
 - **Fonts:** EB Garamond + Inter Tight via Google Fonts.
 - **Assets:** `assets/photos/{hero,salons,atmosphere,products}/` + `assets/logos/`.
 - **Hosting:** Vercel, static deploy.
-- **Source of truth for design:** `DESIGN.md` + the prototype in `Street Cut-handoff/`.
+- **Source of truth for design:** `DESIGN.md` + the prototype in `handoff/`.
 
 ## File map
 
 ```
-index.html                     # production page (renamed from "Street Cut Landing.html" for clean root URL)
+index.html                     # production page (renamed from "landing.html" for clean root URL)
 DESIGN.md                      # design system notes (read first when restyling)
 CLAUDE.md                      # this file
 assets/                        # photos + logos used by the page
-Street Cut-handoff/            # original Claude Design export — design source of truth
+handoff/            # original Claude Design export — design source of truth
 strategy/                      # brief + references from client discovery
 ```
 

@@ -1,4 +1,4 @@
-# Street-Cut — prompt til Claude Design
+# Klip & Karl — prompt til Claude Design
 
 This file has two things:
 1. **The prompt** (next section) — paste this into Claude Design as-is. It's written loose on purpose so the design has room to breathe.
@@ -9,14 +9,14 @@ This file has two things:
 ## ✦ The prompt (paste this into Claude Design)
 
 ```
-Design en landing page til Street-Cut — en kæde af frisørsaloner i København
-og Odense. Den eksisterende side er www.street-cut.dk og fungerer, men ser
+Design en landing page til Klip & Karl — en kæde af frisørsaloner i København
+og Odense. Den eksisterende side er www.klipogkarl.dk og fungerer, men ser
 ud som en Webflow-skabelon. Vi vil bygge den om så den føles som et roligt,
 velkureret magasin frem for en frisørkæde.
 
-Brand-sandheden er: Street-Cut er det enkleste, mest tilgængelige sted at
-få et godt klip i København. Klip fra 399 kr., fem saloner (Falkoner Allé,
-to på Nørrebrogade, Rådhusstræde, Slotsgade i Odense), erfarne frisører,
+Brand-sandheden er: Klip & Karl er det enkleste, mest tilgængelige sted at
+få et godt klip i København. Klip fra 399 kr., fem saloner (Østergade,
+to på Nørrebrogade, Vestergade, Vesterbro i Odense), erfarne frisører,
 bæredygtige produkter. Lav pris, høj smag. Vi vil signalere kuratering
 og enkelhed — aldrig at det er billigt.
 
@@ -52,7 +52,7 @@ Fire sektioner på siden, i denne rækkefølge:
 1) HERO. Eyebrow "KØBENHAVN · ODENSE". Stor serif H1 (vælg én af de fire
    muligheder i brief'en — anbefalingen er "Lige din stil."). Sub i grotesk
    "Erfarne frisører. Fem saloner. Klip fra 399 kr." To CTA'er: "Book tid"
-   (primær, ink baggrund, bone tekst) → street-cut.planway.com, og
+   (primær, ink baggrund, bone tekst) → klipogkarl.planway.com, og
    "Se priser" (sekundær, kun tekst med underline). Portræt-foto til højre.
 
 2) PRISER-TEASER. Fem populære priser stillet op som store rækker —
@@ -99,11 +99,11 @@ Use this if Claude Design asks for more, or if you want to swap out parts of the
 
 ### Brand truth (one paragraph)
 
-Street-Cut er ikke en luksussalon. De er den enkleste, mest tilgængelige vej til et godt klip i København og Odense. Klip fra 399 kr., erfarne frisører, fem saloner spredt på de centrale brokvarterer + Odense, bæredygtige produkter. Det er hverdagsfrisøren — men en hverdagsfrisør med smag. Det centrale paradoks vi designer ind i siden er **lav pris, høj smag** — premium-kvalitet i den visuelle ramme, folkelig pris i prisskiltet.
+Klip & Karl er ikke en luksussalon. De er den enkleste, mest tilgængelige vej til et godt klip i København og Odense. Klip fra 399 kr., erfarne frisører, fem saloner spredt på de centrale brokvarterer + Odense, bæredygtige produkter. Det er hverdagsfrisøren — men en hverdagsfrisør med smag. Det centrale paradoks vi designer ind i siden er **lav pris, høj smag** — premium-kvalitet i den visuelle ramme, folkelig pris i prisskiltet.
 
 ### Hvem skriver vi til
 
-Københavnere og Odenseanere mellem 18 og 45 som vil have et hurtigt, godt klip uden snobberi. Forældre der booker børneklip. Folk der allerede kender Street-Cut og bare skal booke — det er den dominerende use case. **Book tid skal altid være synlig.**
+Københavnere og Odenseanere mellem 18 og 45 som vil have et hurtigt, godt klip uden snobberi. Forældre der booker børneklip. Folk der allerede kender Klip & Karl og bare skal booke — det er den dominerende use case. **Book tid skal altid være synlig.**
 
 ### Hvordan det skal føles
 
@@ -178,8 +178,8 @@ Forbudt: bouncy/spring, scroll-jacking, auto-play, spinning, drop-shadows på in
 
 ### Praktiske referencer
 
-- Eksisterende site (det vi bygger om): https://www.street-cut.dk/
-- Eksisterende priser: https://www.street-cut.dk/priser
+- Eksisterende site (det vi bygger om): https://www.klipogkarl.dk/
+- Eksisterende priser: https://www.klipogkarl.dk/priser
 - Booking-deeplinks pr. salon: se `references.md` i samme mappe
 - Billedmateriale: se `assets/photos/` (hero, saloner, atmosfære, produkter)
 - Logo: se `assets/logos/` (primær, alternativ, hvid)

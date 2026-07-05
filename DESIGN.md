@@ -1,4 +1,4 @@
-# Design notes — Street Cut Landing
+# Design notes — Klip & Karl Landing
 
 Loose guide. Use as scaffold for similar editorial landing pages.
 
